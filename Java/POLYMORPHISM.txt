@@ -1,0 +1,332 @@
+===========================================
+            POLYMORPHISM NOTES
+===========================================
+
+Definition
+----------
+Polymorphism means "One Interface, Many Forms."
+
+It allows the same method name to perform different tasks depending on the object that calls it.
+
+Simple Formula
+--------------
+One Method
+      +
+Different Objects
+      =
+Different Behaviour
+
+Real-Life Meaning
+-----------------
+One action can be performed in many different ways.
+
+Example:
+The action is "Pay"
+
+UPI           → QR Code Payment
+Credit Card   → Card Transaction
+Debit Card    → Bank Card Payment
+Net Banking   → Online Bank Transfer
+
+The method name is the same:
+pay()
+
+But the behaviour changes according to the object.
+
+--------------------------------------------------
+
+REAL-LIFE EXAMPLES OF POLYMORPHISM
+
+1. Online Payment System
+------------------------
+Method : pay()
+
+UPI Payment
+Credit Card Payment
+Debit Card Payment
+Net Banking Payment
+Wallet Payment
+
+Same Method → Different Payment Process
+
+--------------------------------------------------
+
+2. Notification System
+----------------------
+Method : sendNotification()
+
+Email Notification
+SMS Notification
+Push Notification
+WhatsApp Notification
+
+Same Method → Different Notification Types
+
+--------------------------------------------------
+
+3. Navigation App (Google Maps)
+-------------------------------
+Method : calculateRoute()
+
+Car → Uses Highways
+Bike → Uses Narrow Roads
+Walking → Uses Footpaths
+Bus → Uses Bus Routes
+
+Same Method → Different Route Calculation
+
+--------------------------------------------------
+
+4. Printer
+----------
+Method : print()
+
+Inkjet Printer
+Laser Printer
+Thermal Printer
+
+Same Method → Different Printing Technology
+
+--------------------------------------------------
+
+5. Music Player
+---------------
+Method : play()
+
+MP3 Song
+Spotify Song
+Radio
+Podcast
+
+Same Method → Different Audio Source
+
+--------------------------------------------------
+
+6. Camera Application
+---------------------
+Method : capture()
+
+Front Camera
+Rear Camera
+Portrait Mode
+Night Mode
+
+Same Method → Different Camera Function
+
+--------------------------------------------------
+
+7. Banking System
+-----------------
+Method : calculateInterest()
+
+Savings Account
+Current Account
+Fixed Deposit
+
+Same Method → Different Interest Calculation
+
+--------------------------------------------------
+
+8. Hospital Billing System
+--------------------------
+Method : generateBill()
+
+OP Patient
+IP Patient
+Emergency Patient
+
+Same Method → Different Billing Process
+
+--------------------------------------------------
+
+9. Library Management System
+----------------------------
+Method : calculateFine()
+
+Student
+Faculty
+Guest
+
+Same Method → Different Fine Rules
+
+--------------------------------------------------
+
+10. Food Delivery System
+------------------------
+Method : deliver()
+
+Bike Delivery
+Drone Delivery
+Robot Delivery
+Cycle Delivery
+
+Same Method → Different Delivery Method
+
+--------------------------------------------------
+
+11. Ride Booking Application
+----------------------------
+Method : bookRide()
+
+Auto
+Bike Taxi
+Cab
+Premium Cab
+
+Same Method → Different Ride Booking
+
+--------------------------------------------------
+
+12. Video Streaming App
+-----------------------
+Method : playVideo()
+
+Mobile
+Laptop
+Smart TV
+Tablet
+
+Same Method → Different Video Playback
+
+--------------------------------------------------
+
+13. Authentication System
+-------------------------
+Method : login()
+
+Password Login
+OTP Login
+Face ID
+Fingerprint
+
+Same Method → Different Authentication Method
+
+--------------------------------------------------
+
+14. Courier Service
+-------------------
+Method : shipPackage()
+
+Standard Delivery
+Express Delivery
+Overnight Delivery
+
+Same Method → Different Shipping Service
+
+--------------------------------------------------
+
+15. Robot System
+----------------
+Method : move()
+
+Walking Robot
+Flying Drone
+Swimming Robot
+
+Same Method → Different Movement
+
+--------------------------------------------------
+
+16. Game Characters
+-------------------
+Method : attack()
+
+Warrior → Sword Attack
+Archer → Arrow Attack
+Wizard → Magic Attack
+
+Same Method → Different Attack Style
+
+--------------------------------------------------
+
+17. Drone System
+----------------
+Method : fly()
+
+Camera Drone
+Delivery Drone
+Military Drone
+
+Same Method → Different Flying Purpose
+
+--------------------------------------------------
+
+18. University System
+---------------------
+Method : calculateGrade()
+
+UG Student
+PG Student
+PhD Student
+
+Same Method → Different Grading Rules
+
+--------------------------------------------------
+
+19. Vehicle Navigation
+----------------------
+Method : startEngine()
+
+Car
+Bike
+Truck
+Bus
+
+Same Method → Different Engine Behaviour
+
+--------------------------------------------------
+
+20. Smart Home System
+---------------------
+Method : turnOn()
+
+Light
+Fan
+AC
+TV
+
+Same Method → Different Device Operation
+
+==================================================
+          EASY TRICK TO REMEMBER
+==================================================
+
+One Work
+     ↓
+Many Ways to Perform It
+     ↓
+POLYMORPHISM
+
+Examples
+
+pay()                  → UPI, Card, Wallet
+login()                → Password, OTP, Face ID
+print()                → Laser, Inkjet
+play()                 → MP3, Spotify
+deliver()              → Bike, Drone
+attack()               → Sword, Arrow, Magic
+calculateInterest()    → Savings, Current, FD
+generateBill()         → OP, IP, Emergency
+
+==================================================
+BEST APPLICATIONS FOR JAVA LAB PROGRAMS
+==================================================
+
+1. Online Payment System ⭐⭐⭐⭐⭐
+2. Notification System ⭐⭐⭐⭐⭐
+3. Banking System ⭐⭐⭐⭐⭐
+4. Hospital Billing System ⭐⭐⭐⭐☆
+5. Library Management System ⭐⭐⭐⭐☆
+6. Food Delivery System ⭐⭐⭐⭐☆
+7. Ride Booking System ⭐⭐⭐⭐☆
+8. Navigation System ⭐⭐⭐⭐☆
+9. Smart Home Automation ⭐⭐⭐⭐☆
+10. Game Character System ⭐⭐⭐⭐☆
+
+==================================================
+INTERVIEW/VIVA DEFINITION
+==================================================
+
+"Polymorphism is an Object-Oriented Programming concept in which the same method can perform different tasks depending on the object that invokes it. It provides flexibility, code reusability, and makes programs easier to extend and maintain."
+
+===========================================

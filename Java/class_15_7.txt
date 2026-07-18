@@ -1,0 +1,63 @@
+public class ShoppingCart{
+    private Product[] items = new Product[10];
+    private List<Product> itemList = new ArrayList<>();
+    public void addProduct(Product product){
+        items.add(product);
+
+    }
+}
+//ADDING ELEMENTS
+student.add("alice");
+student.add("bob");
+student.add("diana");
+//Add at specific position
+students.add(1, "Eve");
+System.out.println("After insertion:"+students);
+
+//Add allfrom another collection
+List<String> morestudents = new ArrayList<>();
+morestudents.add("Frank");
+students.addAll(morestudents);
+
+//Accessing elements
+String first = students.get(0);
+String second = students.get(1);
+System.out.println("First student: " + first);
+System.out.println("Second student: " + second);
+//Removing Elements 
+students.remove(1);
+students.remove("alice");
+System.out.println("After removal: " + students);
+
+//Remove all elemets matching a condition
+students.remove(name -> name.startsWith("F"));
+System.out.println("After removing names starting with F: " + students);
+
+//checking contents
+boolean hasalice = students.contains("alice");
+boolean hasbob = students.contains("bob");
+System.out.println("Contains alice: " + hasalice);
+System.out.println("Contains bob: " + hasbob);
+
+int index = students.indexOf("charlie");
+System.out.println("Index of charlie: " + index);
+
+//size and capacity
+int size = students.size();
+boolean empty = students.isEmpty();
+System.out.println("Size: " + size + ",Empty: " + empty);
+
+//Interation-mutiple ways
+
+System.out.println("Iterating using for-each loop:");
+for(String student : students){
+    System.out.println(student);
+}
+System.out.println("--traditional for loop---")
+for (int i = 0; i < students.size(); i++){
+    System.out.println("Students")
+}
+ A course registration system 
+ every course has code, codename, ,course credits 
+ do not give direct access to all use encapsulation
+ remove course, add a new course , find coude , for calculating thr total credits, show credits 
