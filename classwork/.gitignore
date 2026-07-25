@@ -1,0 +1,9 @@
+# Java build output
+*.class
+
+# IDE settings
+.idea/
+.vscode/
+out/
+build/
+target/
